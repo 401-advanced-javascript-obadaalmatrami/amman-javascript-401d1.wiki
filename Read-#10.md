@@ -88,10 +88,6 @@ initialise
 
 O(n) space-time
 
-copy
-
-O(n) space-time
-
 enqueue (insert)
 
 O(1) Space-time
