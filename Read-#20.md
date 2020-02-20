@@ -8,10 +8,6 @@ We render it where we want
 We pay attention to the state and react as it changes.
 COMPONENTS!
 
-
-STATE!
-
-
 React
 We will be using React in this course to learn these basic principles
 As a component-based system, React does an awful lot for us, principally, it gets out of the way and makes it EASY to implement your application the way you see it, using familiar tools.
